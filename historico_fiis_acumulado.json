@@ -6888,6 +6888,13 @@
         "valor": "0,45"
     },
     {
+        "ativo": "BTHI11",
+        "tipo": "Dividendos",
+        "data_com": "03/12/26",
+        "data_pagamento": "14/12/26",
+        "valor": "0,45"
+    },
+    {
         "ativo": "BTHR11",
         "tipo": "Dividendos",
         "data_com": "11/11/26",
@@ -23961,6 +23968,13 @@
         "valor": "0,07"
     },
     {
+        "ativo": "MCLO11",
+        "tipo": "Dividendos",
+        "data_com": "03/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "0,07"
+    },
+    {
         "ativo": "MCOR34",
         "tipo": "Dividendo",
         "data_com": "13/05/2026",
@@ -31353,6 +31367,13 @@
         "valor": "11,58"
     },
     {
+        "ativo": "RZLC11",
+        "tipo": "Dividendos",
+        "data_com": "03/12/26",
+        "data_pagamento": "10/12/26",
+        "valor": "10,47"
+    },
+    {
         "ativo": "RZRM11",
         "tipo": "Dividendos",
         "data_com": "11/11/26",
@@ -36510,6 +36531,13 @@
         "data_com": "04/11/26",
         "data_pagamento": "11/11/26",
         "valor": "1,24"
+    },
+    {
+        "ativo": "VGRM11",
+        "tipo": "Dividendos",
+        "data_com": "02/12/26",
+        "data_pagamento": "09/12/26",
+        "valor": "1,12"
     },
     {
         "ativo": "VHFA11",
