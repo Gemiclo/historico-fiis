@@ -1645,6 +1645,13 @@
         "valor": "0,09"
     },
     {
+        "ativo": "ALZR11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,09"
+    },
+    {
         "ativo": "AMGN34",
         "tipo": "Dividendo",
         "data_com": "13/05/2026",
@@ -5978,6 +5985,13 @@
         "valor": "0,92"
     },
     {
+        "ativo": "BPML11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,92"
+    },
+    {
         "ativo": "BQQW39",
         "tipo": "Dividendo",
         "data_com": "25/03/2026",
@@ -6396,6 +6410,13 @@
         "data_com": "18/11/26",
         "data_pagamento": "26/11/26",
         "valor": "0,57"
+    },
+    {
+        "ativo": "BROF11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "1,05"
     },
     {
         "ativo": "BRSR3",
@@ -6871,6 +6892,13 @@
         "tipo": "Dividendos",
         "data_com": "19/11/26",
         "data_pagamento": "27/11/26",
+        "valor": "1,00"
+    },
+    {
+        "ativo": "BTAL11",
+        "tipo": "Dividendos",
+        "data_com": "17/12/26",
+        "data_pagamento": "28/12/26",
         "valor": "1,00"
     },
     {
@@ -14007,6 +14035,13 @@
         "valor": "0,95"
     },
     {
+        "ativo": "FCFL11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,95"
+    },
+    {
         "ativo": "FCXO34",
         "tipo": "Dividendo",
         "data_com": "13/04/2026",
@@ -14915,6 +14950,13 @@
         "data_com": "18/11/26",
         "data_pagamento": "26/11/26",
         "valor": "0,07"
+    },
+    {
+        "ativo": "FTCA11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,08"
     },
     {
         "ativo": "FTCE11B",
@@ -30639,6 +30681,13 @@
         "valor": "0.184109"
     },
     {
+        "ativo": "RDOR3",
+        "tipo": "JCP",
+        "data_com": "17/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.184572"
+    },
+    {
         "ativo": "RECD11",
         "tipo": "Dividendos",
         "data_com": "31/03/26",
@@ -34031,6 +34080,13 @@
         "tipo": "Dividendos",
         "data_com": "13/11/26",
         "data_pagamento": "25/11/26",
+        "valor": "0,11"
+    },
+    {
+        "ativo": "SNID11",
+        "tipo": "Dividendos",
+        "data_com": "15/12/26",
+        "data_pagamento": "23/12/26",
         "valor": "0,11"
     },
     {
@@ -38836,6 +38892,13 @@
         "valor": "0,08"
     },
     {
+        "ativo": "VVCR11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,09"
+    },
+    {
         "ativo": "VVDI11",
         "tipo": "Dividendos",
         "data_com": "08/09/26",
@@ -38967,6 +39030,13 @@
         "data_com": "18/11/26",
         "data_pagamento": "26/11/26",
         "valor": "0,04"
+    },
+    {
+        "ativo": "VVRI11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,05"
     },
     {
         "ativo": "W1AB34",
@@ -39984,6 +40054,13 @@
         "valor": "0,32"
     },
     {
+        "ativo": "XPIN11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,36"
+    },
+    {
         "ativo": "XPLG11",
         "tipo": "Dividendos",
         "data_com": "31/03/26",
@@ -40110,6 +40187,13 @@
         "valor": "0,80"
     },
     {
+        "ativo": "XPML11",
+        "tipo": "Dividendos",
+        "data_com": "16/12/26",
+        "data_pagamento": "23/12/26",
+        "valor": "0,80"
+    },
+    {
         "ativo": "XPSF11",
         "tipo": "Dividendos",
         "data_com": "31/03/26",
@@ -40192,6 +40276,13 @@
         "data_com": "29/09/2026",
         "data_pagamento": "11/11/2026",
         "valor": "0.084484"
+    },
+    {
+        "ativo": "YDUQ3",
+        "tipo": "Dividendo",
+        "data_com": "17/12/2026",
+        "data_pagamento": "30/12/2026",
+        "valor": "0.746115"
     },
     {
         "ativo": "YUMR34",
